@@ -1320,3 +1320,17 @@ record and pass a local eval before it changes provider order, cost policy, or f
   Source: https://k.sina.com.cn/article_5953740931_162dee0830670404w8.html?from=pcsearch
   Signal: Daily Sina collector selected this with score=8, theme=tool_implementation, lane=local_skill_or_tool. Verify exact article before use. Signals: +5:claude code, +3:anthropic. Intro: 领到手的也别高兴太早，额度在 11 月 5 日下午 3 点清零。这笔钱的由头，是 Claude Code 的云端会话正式转正...
   Routing use: track as provider/cost/capability pressure; do not auto-promote without a local benchmark.
+
+## Intake: 2026-09-29-103001 Sina Signals
+
+These are public-news intake signals, not routing decisions. Each item must become an evidence
+record and pass a local eval before it changes provider order, cost policy, or fallback behavior.
+
+- **Anthropic表示，Claude.ai、Claude API和Claude Code均出现问题。**
+  Source: https://finance.sina.com.cn/7x24/2026-09-29/doc-initphzz2847093.shtml?from=pcsearch
+  Signal: Daily Sina collector selected this with score=5, theme=tool_implementation, lane=local_skill_or_tool. Verify exact article before use. Signals: +5:claude code, +3:anthropic, +2:api, -5:finance_without_tool_signal. Intro: Anthropic表示，Claude.ai、Claude API和Claude Code均出现问题。...
+  Routing use: track as provider/cost/capability pressure; do not auto-promote without a local benchmark.
+- **Claude.ai、Claude Code等服务出现故障，Anthropic正在调查**
+  Source: https://finance.sina.com.cn/jjxw/2026-09-29/doc-initphzz2842947.shtml?from=pcsearch
+  Signal: Daily Sina collector selected this with score=5, theme=tool_implementation, lane=local_skill_or_tool. Verify exact article before use. Signals: +5:claude code, +3:anthropic, +2:api, -5:finance_without_tool_signal. Intro: 9月29日，Anthropic旗下人工智能服务Claude出现服务异常。据其官方状态页面显示，Claude.ai（含桌面端与移动端应用）、Claude Code、Claude Cowork均出现错误率升高情况，公司正调查故障原因。受影响用户可能遭遇请求失败、对话加载或发送失败、被要求重新登录等问题，部分请求重试后可恢复正常。截至当前，Claude Console与Claude API仍正常运行，前述三类服务处于“部分中断”状态，Anthropic尚未公布本次故障的具体原因及预计恢复时间。(AI生成)
+  Routing use: track as provider/cost/capability pressure; do not auto-promote without a local benchmark.
