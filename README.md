@@ -6,7 +6,7 @@
 
 [![CI](https://github.com/yingchen-coding/modelbroker/actions/workflows/ci.yml/badge.svg)](https://github.com/yingchen-coding/modelbroker/actions/workflows/ci.yml)
 [![Python](https://img.shields.io/badge/python-3.11%2B-blue.svg)](pyproject.toml)
-[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/license-MITNC--1.0-blue.svg)](LICENSE)
 
 ![modelbroker: run out of Claude quota, keep working on Codex, and auto-resume the moment the window resets](assets/demo.svg)
 
@@ -355,4 +355,4 @@ broker run -t reasoning "refactor this module"
 
 ## License
 
-MIT © Ying Chen
+MIT + NO CLAUDE License (MITNC-1.0) © Ying Chen — see [LICENSE](LICENSE).
